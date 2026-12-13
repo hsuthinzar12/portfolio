@@ -33,7 +33,6 @@ export default function AwardsSection() {
         </div>
         <div className="awards-credit">
           <p className="awards-team">Team Ocean Blue · StockSense</p>
-          <span>StockSense is now known as Operight.</span>
         </div>
       </div>
     </section>
