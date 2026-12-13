@@ -130,11 +130,9 @@ export default function Home() {
             viewport={{ once: true, amount: 0.3 }}
             variants={fadeUp}
           >
-            <span className="section-kicker">A little about me</span>
+            <span className="section-kicker">About</span>
             <h2>
-              Curious by nature.
-              <br />
-              <span>Considerate by design.</span>
+              A Little <span>About Me</span>
             </h2>
           </motion.div>
           <div className="about-grid">
@@ -145,20 +143,12 @@ export default function Home() {
               viewport={{ once: true, amount: 0.2 }}
               variants={fadeUp}
             >
-              <span className="card-index">01 / ABOUT</span>
+              <span className="card-index">01 / MY BACKGROUND</span>
               <p>
-                I’m a UI/UX designer with a background in frontend development
-                and CMS platforms. Currently working as a UI/UX Intern, I’m
-                continuing to grow my design skills and explore ways to turn
-                complex workflows into simple, intuitive experiences.
+                I’m a UI/UX designer with two years of experience in frontend development and CMS maintenance. As a UI/UX intern, I’m building on that technical foundation to turn complex workflows into simple, intuitive experiences.
               </p>
               <p>
-                At MetaTeam Myanmar, I gained hands-on experience in frontend
-                development and CMS maintenance, supporting more than 300 dental
-                websites, improving WordPress layouts, and investigating Shopify
-                plugin issues. At UXMM’s Into the AI Ocean Buildathon, I
-                contributed to StockSense with Team Ocean Blue, which won the
-                Best Idea Award and the Funded Award ($1,000 investment).
+                At MetaTeam Myanmar, I supported more than 300 dental websites, improved WordPress layouts and investigated Shopify plugin issues. At UXMM’s Into the AI Ocean Buildathon, I teamed up with fellow participants to create StockSense as Team Ocean Blue. Our project won the Best Idea Award and the Funded Award, which included a $1,000 investment.
               </p>
               <a
                 className="text-link"
